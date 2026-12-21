@@ -3356,8 +3356,17 @@ a.prototype-link {
 ```
 
 
-## O
+## OUTPUT:
 
+![Screenshot 1](./1.png)
+
+![Screenshot 2](./2.png)
+
+![Screenshot 3](./3.png)
+
+![Screenshot 4](./4.png)
+
+![Screenshot 5](./5.png)
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
