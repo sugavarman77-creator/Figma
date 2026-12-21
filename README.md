@@ -1,5 +1,6 @@
 # Ex09 Event Registration Web Application
-## Date:
+## Date:11/12/2026
+## REG NO:26016351
 
 ## AIM:
 To design, develop and deploy a web application for event registration.
@@ -33,8 +34,13 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
-SPORTS DAY 2026
-Home Page
+# Sports Day 2026
+
+## Home Page
+
+### HTML
+
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -58,7 +64,11 @@ Home Page
 <div class="gesture-indicator" ></div></div></div>
 </body>
 </html>
-CSS
+```
+
+### CSS
+
+```css
 @import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
 * {
   -webkit-font-smoothing: antialiased;
@@ -309,7 +319,13 @@ a {
   background-color: #152b50;
   border-radius: 3px;
 }
-HTML
+```
+
+## Explore Events Page
+
+### HTML
+
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -377,7 +393,11 @@ HTML
 <div class="home-indicator" ><div class="gesture-indicator" ></div></div></div>
 </body>
 </html>
-CSS
+```
+
+### CSS
+
+```css
 @import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
 * {
   -webkit-font-smoothing: antialiased;
@@ -855,7 +875,13 @@ a {
   background-color: #152b50;
   border-radius: 3px;
 }
-HTML
+```
+
+## Event Registration Page
+
+### HTML
+
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -912,7 +938,11 @@ HTML
 <div class="home-indicator" ><div class="gesture-indicator" ></div></div></div>
 </body>
 </html>
-CSS
+```
+
+### CSS
+
+```css
 :root {
   --font-family-inter: 'Inter', sans-serif;
   --text-rgb-21-43-80: rgba(21, 43, 80, 1);
@@ -2010,7 +2040,13 @@ a.prototype-link {
   flex-shrink: 1;
   background-color: rgba(246, 248, 252, 1);
 }
-HTML
+```
+
+## Login Page
+
+### HTML
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -2102,7 +2138,11 @@ to give your best.</span></p>
 
 </body>
 </html>
-CSS
+```
+
+### CSS
+
+```css
 :root {
   --font-family-inter: 'Inter', sans-serif;
   --text-rgb-21-43-80: rgba(21, 43, 80, 1);
@@ -2690,7 +2730,13 @@ a.prototype-link {
   flex-shrink: 1;
   background-color: rgba(246, 248, 252, 1);
 }
-HTML
+```
+
+## Success Page
+
+### HTML
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -2771,7 +2817,11 @@ your team spirit and your best game.</span></p>
 
 </body>
 </html>
-CSS
+```
+
+### CSS
+
+```css
 :root {
   --font-family-inter: 'Inter', sans-serif;
   --text-rgb-21-43-80: rgba(21, 43, 80, 1);
@@ -3303,9 +3353,15 @@ a.prototype-link {
   flex-shrink: 1;
   background-color: rgba(246, 248, 252, 1);
 }
+```
+
 
 ## OUTPUT:
-
+![alt text](<sportsregistration/screenshot/Screenshot 2026-12-08 210044.png>)
+![alt text](<sportsregistration/screenshot/Screenshot 2026-12-08 210228.png>)
+![alt text](<sportsregistration/screenshot/Screenshot 2026-12-08 210250.png>)
+![alt text](<sportsregistration/screenshot/Screenshot 2026-12-08 210322.png>)
+![alt text](<sportsregistration/screenshot/Screenshot 2026-12-08 210350.png>)
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
